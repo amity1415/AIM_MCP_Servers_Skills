@@ -1351,6 +1351,8 @@ python -m mcplab.server --backend local --transport http --port 8800
 
 This runs until you stop it. In a **second terminal** (activate the environment there too), send a request with the HTTP client from a Python prompt:
 
+macOS and Windows (inside the activated virtual environment):
+
 ```bash
 python -c "from mcplab.http import HttpClient; c = HttpClient('http://127.0.0.1:8800/mcp'); print(c.initialize()['serverInfo']); print([t['name'] for t in c.list_tools()])"
 ```

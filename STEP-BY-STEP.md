@@ -15,7 +15,7 @@ The whole build as a checklist, with every command and its expected result. The 
 - [ ] `.env` created from `.env.example` with your key (or plan to work offline).
 - [ ] `python ../check.py 1` → `ALL CHECKS PASSED. Module 1 is complete.`
 - [ ] `python -m mcplab.client tools` → `get_ticket`, `search_tickets`.
-- [ ] `python -m mcplab.client call get_ticket '{"ticket_id": "H-1001"}' --trace` → `initialize`, `notifications/initialized`, `tools/call` in the trace.
+- [ ] `python -m mcplab.client call get_ticket '{"ticket_id": "H-1001"}' --trace` → `initialize`, `notifications/initialized`, `tools/call` in the trace. On Windows PowerShell 5.1, type it as `python -m mcplab.client call get_ticket '{\"ticket_id\": \"H-1001\"}' --trace`.
 - [ ] `python -m mcplab.client read helpdesk://policies/sla` → the SLA table.
 - [ ] `python -m mcplab.host K-01 --backend local --out runs/m1-k01 --model replay-v1` → `passed: true`.
 - [ ] `python -m mcplab.host K-03 --backend local --out runs/m1-k03 --model replay-v1` → `unknown tool`, `passed: false`.

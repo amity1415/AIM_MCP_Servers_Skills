@@ -167,6 +167,8 @@ def harden(tools, api):
 
 ## Check and run
 
+macOS and Windows (inside the activated virtual environment):
+
 ```bash
 python ../check.py 4
 ```

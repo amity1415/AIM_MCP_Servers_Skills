@@ -244,6 +244,8 @@ def resource_metadata(api_url):
 
 ## Check and run
 
+macOS and Windows (inside the activated virtual environment):
+
 ```bash
 python ../check.py 3
 ```

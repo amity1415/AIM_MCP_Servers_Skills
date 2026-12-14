@@ -20,13 +20,27 @@ Also in this repository: the [course plan and assessment](COURSE.md), the [proje
 
 Use Python 3.12. No packages are needed.
 
-    cd project
-    python -m unittest discover -s tests -v
-    python -m mcplab.interop check --out runs/interop
-    python -m mcplab.benchmark --out runs/offline --model replay-v1
-    cp .env.example .env        # then add your key after OPENAI_API_KEY=
-    python -m mcplab.host K-09 --auth --contracts --guard --skills --out runs/k09
-    python -m mcplab.benchmark --out runs/live-small --variants baseline full
+**macOS** (Terminal)
+```bash
+cd project
+python3.12 -m unittest discover -s tests -v
+python3.12 -m mcplab.interop check --out runs/interop
+python3.12 -m mcplab.benchmark --out runs/offline --model replay-v1
+cp .env.example .env        # then add your key after OPENAI_API_KEY=
+python3.12 -m mcplab.host K-09 --auth --contracts --guard --skills --out runs/k09
+python3.12 -m mcplab.benchmark --out runs/live-small --variants baseline full
+```
+
+**Windows** (PowerShell)
+```powershell
+cd project
+py -3.12 -m unittest discover -s tests -v
+py -3.12 -m mcplab.interop check --out runs/interop
+py -3.12 -m mcplab.benchmark --out runs/offline --model replay-v1
+Copy-Item .env.example .env        # then add your key after OPENAI_API_KEY=
+py -3.12 -m mcplab.host K-09 --auth --contracts --guard --skills --out runs/k09
+py -3.12 -m mcplab.benchmark --out runs/live-small --variants baseline full
+```
 
 The tests, the interop check and the offline benchmark need no key. `--model replay-v1` works on every host and benchmark command. Use a fresh `--out` folder for each run. To connect Claude Code, see [Module 5](implementation/guide/05-module-5-skills-clients.md).
 

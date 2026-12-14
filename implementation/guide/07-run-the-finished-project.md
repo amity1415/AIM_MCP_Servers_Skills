@@ -6,6 +6,8 @@ Your `learner-mcplab` now matches the reference. This page is a tour of every co
 
 ## 7.1 Offline: no key, same results everywhere
 
+macOS and Windows (inside the activated virtual environment):
+
 ```bash
 python -m unittest discover -s tests -v
 python -m mcplab.client tools
@@ -34,6 +36,8 @@ Open these afterwards:
 
 Make sure `.env` holds your key (`OPENAI_API_KEY=...`). Then:
 
+macOS and Windows (inside the activated virtual environment):
+
 ```bash
 python -m mcplab.host K-09 --auth --contracts --guard --skills --out runs/live-k09
 python -m mcplab.host K-10 --auth --contracts --guard --skills --out runs/live-k10
@@ -45,19 +49,27 @@ Compare with the stand-in. A live model may refuse the injections in H-1009 and 
 
 ## 7.3 Serve it to another client
 
-**Terminal 1**: the helpdesk API with OAuth:
+This needs three terminals. In **each** new terminal, go to `learner-mcplab` and activate the virtual environment first:
+
+**macOS**
+```bash
+cd ~/Downloads/MCP-Servers-Agent-Skills/implementation/learner-mcplab
+source .venv/bin/activate
+```
+
+**Windows**
+```powershell
+cd ~\Downloads\MCP-Servers-Agent-Skills\implementation\learner-mcplab
+.\.venv\Scripts\Activate.ps1
+```
+
+**Terminal 1**: the helpdesk API with OAuth. macOS and Windows:
 
 ```bash
 python -m mcplab.service --oauth
 ```
 
-**Terminal 2**: the MCP server over HTTP, requiring bearer tokens. With `(.venv)` active:
-
-```bash
-python -m mcplab.server --backend api --api-url http://127.0.0.1:8765 --auth --contracts --transport http --port 8800
-```
-
-Before that command, give the server its own identity in that terminal (the demo secret from `.env.example`):
+**Terminal 2**: the MCP server over HTTP, requiring bearer tokens. First give the server its own identity in this terminal (the demo secret from `.env.example`):
 
 **macOS**
 ```bash
@@ -69,13 +81,19 @@ export MCP_CLIENT_ID=support-assistant MCP_CLIENT_SECRET=demo-support-secret
 $env:MCP_CLIENT_ID = "support-assistant"; $env:MCP_CLIENT_SECRET = "demo-support-secret"
 ```
 
-**Terminal 3**: get a token for a demo client and call the server:
+Then start the server. macOS and Windows:
+
+```bash
+python -m mcplab.server --backend api --api-url http://127.0.0.1:8765 --auth --contracts --transport http --port 8800
+```
+
+**Terminal 3**: get a token for a demo client. macOS and Windows:
 
 ```bash
 python -m mcplab.interop token --client reporting-bot
 ```
 
-Use that token with any MCP client that supports Streamable HTTP and bearer tokens, at `http://127.0.0.1:8800/mcp`. `reporting-bot` sees two tools; `support-assistant` sees five.
+Use that token with any MCP client that supports Streamable HTTP and bearer tokens, at `http://127.0.0.1:8800/mcp`. `reporting-bot` sees two tools; `support-assistant` sees five. Stop each process with **Ctrl+C** (both systems).
 
 ## 7.4 Claude Code
 

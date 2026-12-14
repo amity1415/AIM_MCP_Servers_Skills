@@ -8,6 +8,8 @@ You've built all five modules. Now prove that your project is a replica of the r
 
 From inside `learner-mcplab`, with `(.venv)` showing:
 
+macOS and Windows (inside the activated virtual environment):
+
 ```bash
 python ../check.py all
 ```
@@ -19,6 +21,8 @@ ALL CHECKS PASSED. Your project is a complete replica of the reference.
 ```
 
 ## 6.2 The comparator
+
+macOS and Windows (inside the activated virtual environment):
 
 ```bash
 python ../compare.py
@@ -60,6 +64,8 @@ RESULT: NO REAL DIFFERENCE. Your build matches the reference in every file and e
 | `N runs differ` | Some logic differs | The `differs:` lines name the variant and task; run that task with those flags in both projects and compare the traces |
 
 ## 6.4 Compare any two folders
+
+macOS and Windows (inside the activated virtual environment):
 
 ```bash
 python ../compare.py --implemented path/to/a/build --reference ../../project

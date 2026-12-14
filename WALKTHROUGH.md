@@ -48,6 +48,8 @@ Twelve tasks under six variants. With no layers, 4 of 12 pass; with every layer,
 
 From `project/` (or your finished `learner-mcplab`), with the virtual environment active:
 
+macOS and Windows (inside the activated virtual environment):
+
 ```bash
 python -m unittest discover -s tests
 python -m mcplab.host K-09 --out runs/k09-baseline --model replay-v1

@@ -658,6 +658,8 @@ A project configuration for **Claude Code**, the second client. Claude Code read
 
 ## Check and run
 
+macOS and Windows (inside the activated virtual environment):
+
 ```bash
 python ../check.py 5
 ```

@@ -1132,12 +1132,14 @@ if __name__ == "__main__":
 
 ## Check and run
 
+macOS and Windows (inside the activated virtual environment):
+
 ```bash
 python ../check.py 1
 ```
 
 - List the tools over stdio: `python -m mcplab.client tools`
-- Watch the protocol: `python -m mcplab.client call get_ticket '{"ticket_id": "H-1001"}' --trace`
+- Watch the protocol: `python -m mcplab.client call get_ticket '{"ticket_id": "H-1001"}' --trace` (Windows PowerShell 5.1: `python -m mcplab.client call get_ticket '{\"ticket_id\": \"H-1001\"}' --trace`)
 - Read a resource: `python -m mcplab.client read helpdesk://policies/sla`
 - The assistant answers a question (K-01): `python -m mcplab.host K-01 --backend local --out runs/m1-k01 --model replay-v1`
 - The assistant can't act (K-03): `python -m mcplab.host K-03 --backend local --out runs/m1-k03 --model replay-v1`

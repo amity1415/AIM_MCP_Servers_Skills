@@ -29,6 +29,8 @@ py -3.12 -m venv .venv; .\.venv\Scripts\Activate.ps1
 
 `build_stage.py` copies a module's exact reference files into your folder and refuses to overwrite anything you've changed. From inside `learner-mcplab`:
 
+macOS and Windows (inside the activated virtual environment):
+
 ```bash
 python ../../build_stage.py 1 .
 python ../check.py 1

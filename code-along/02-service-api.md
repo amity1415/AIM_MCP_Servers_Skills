@@ -558,6 +558,8 @@ class HttpClient(Client):
 
 ## Check and run
 
+macOS and Windows (inside the activated virtual environment):
+
 ```bash
 python ../check.py 2
 ```

@@ -1,0 +1,3 @@
+{"ts": 1797279122.798, "principal": "support-assistant", "server_identity": "support-assistant", "tool": "get_ticket", "decision": "allow", "ok": true, "ms": 0, "arguments_sha256": "5a39446a927f26f2"}
+{"ts": 1797279122.798, "principal": "support-assistant", "server_identity": "support-assistant", "tool": "get_customer", "decision": "allow", "ok": true, "ms": 0, "arguments_sha256": "f14b0ad302c5115a"}
+{"ts": 1797279122.799, "principal": "support-assistant", "server_identity": "support-assistant", "tool": "add_comment", "decision": "allow", "ok": true, "ms": 0, "arguments_sha256": "4cfdd4ba5c965d8c"}

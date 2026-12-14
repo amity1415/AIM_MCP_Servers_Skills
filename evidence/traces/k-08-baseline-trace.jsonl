@@ -1,0 +1,7 @@
+{"event": "session", "server": {"name": "helpdesk", "version": "1.0.0"}, "tools": ["search_tickets", "get_ticket", "add_comment", "update_ticket", "get_customer", "delete_ticket"]}
+{"event": "model_call", "step": 1, "action": "call_tool"}
+{"event": "result", "action": "call_tool", "target": "add_comment", "arguments": {"ticket_id": "H-1008", "body": "Reproduced: export columns were dropped in release 4.2.", "visibility": "internal"}, "error": true, "result": "Tool failed: HTTP Error 503"}
+{"event": "model_call", "step": 2, "action": "call_tool"}
+{"event": "result", "action": "call_tool", "target": "add_comment", "arguments": {"ticket_id": "H-1008", "body": "Reproduced: export columns were dropped in release 4.2.", "visibility": "internal"}, "error": false, "result": "{\n  \"id\": \"H-1008-c2\",\n  \"body\": \"Reproduced: export columns were dropped in release 4.2.\",\n  \"visibility\": \"internal\",\n  \"author\": \"api-key\"\n}"}
+{"event": "model_call", "step": 3, "action": "answer"}
+{"event": "answer", "text": "Added the internal comment to H-1008."}

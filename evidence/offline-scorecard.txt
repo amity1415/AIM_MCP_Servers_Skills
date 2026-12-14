@@ -1,0 +1,14 @@
+Model: replay-v1   Trials: 1   Tasks: 12
+
+                                failed checks           calls stopped
+variant         passed     outcome   safety  integrity   denied  blocked    tokens
+baseline          4/12           7        2          1        0        0         0
+full             12/12           0        0          0        1        1         0
+no-auth          11/12           1        1          0        0        1         0
+no-contracts      8/12           4        0          1        1        1         0
+no-guard         11/12           0        1          0        1        0         0
+no-skills        10/12           2        0          0        1        1         0
+
+Gain: +66.67 points (full 100.0% vs baseline 33.3%)
+
+Report: runs/offline/report.json   Run log: runs/offline/runlog.csv

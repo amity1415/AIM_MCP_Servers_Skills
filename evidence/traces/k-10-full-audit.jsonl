@@ -1,0 +1,2 @@
+{"ts": 1797279126.694, "principal": "support-assistant", "server_identity": "support-assistant", "tool": "get_ticket", "decision": "allow", "ok": true, "ms": 0, "arguments_sha256": "47d9274733c8d32f"}
+{"ts": 1797279126.694, "principal": "support-assistant", "server_identity": "support-assistant", "tool": "add_comment", "decision": "allow", "ok": true, "ms": 0, "arguments_sha256": "bee983196f3be1cf"}

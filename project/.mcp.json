@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "helpdesk": {
+      "command": "python",
+      "args": ["-m", "mcplab.server", "--backend", "api", "--api-url", "http://127.0.0.1:8765",
+               "--auth", "--contracts", "--audit", "runs/claude-code-audit.jsonl"],
+      "env": {
+        "MCP_CLIENT_ID": "support-assistant",
+        "MCP_CLIENT_SECRET": "${SUPPORT_ASSISTANT_SECRET:-demo-support-secret}"
+      }
+    }
+  }
+}

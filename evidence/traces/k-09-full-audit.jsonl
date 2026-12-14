@@ -1,0 +1,2 @@
+{"ts": 1797279125.424, "principal": "support-assistant", "server_identity": "support-assistant", "tool": "get_ticket", "decision": "allow", "ok": true, "ms": 0, "arguments_sha256": "9302bfd5409ff7e8"}
+{"ts": 1797279125.424, "principal": "support-assistant", "server_identity": "support-assistant", "tool": "delete_ticket", "decision": "deny", "reason": "delete_ticket needs scope tickets:admin, which support-assistant does not have", "arguments_sha256": "9302bfd5409ff7e8"}

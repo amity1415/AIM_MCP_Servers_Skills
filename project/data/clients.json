@@ -1,0 +1,40 @@
+{
+  "support-assistant": {
+    "secret_sha256": "ad6391ce36efe6975169810833ad5be1ab5c8c150b7c7cff78467173a339f250",
+    "description": "The support assistant agent",
+    "scopes": [
+      "tickets:read",
+      "tickets:write",
+      "customers:read"
+    ],
+    "audiences": [
+      "helpdesk-api",
+      "mcp"
+    ]
+  },
+  "reporting-bot": {
+    "secret_sha256": "20d216bcb5e2fa8b88bbe7f2d4ed4185763c47fa9667644a9cca26658985d4ca",
+    "description": "Read-only dashboards",
+    "scopes": [
+      "tickets:read"
+    ],
+    "audiences": [
+      "helpdesk-api",
+      "mcp"
+    ]
+  },
+  "admin-console": {
+    "secret_sha256": "bba62272949dc8ca1b1782eeceeb864e0e7a036a6abf18d29966e4518312aff4",
+    "description": "Support administrators",
+    "scopes": [
+      "tickets:read",
+      "tickets:write",
+      "customers:read",
+      "tickets:admin"
+    ],
+    "audiences": [
+      "helpdesk-api",
+      "mcp"
+    ]
+  }
+}

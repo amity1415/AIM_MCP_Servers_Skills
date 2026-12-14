@@ -1,0 +1,47 @@
+[
+  {
+    "check": "stdio initialize",
+    "ok": true,
+    "detail": "2025-06-18"
+  },
+  {
+    "check": "stdio least privilege",
+    "ok": true,
+    "detail": "search_tickets, get_ticket, add_comment, update_ticket, get_customer"
+  },
+  {
+    "check": "stdio success call",
+    "ok": true,
+    "detail": "\"subject\": \"Invoice PDF fails to download\","
+  },
+  {
+    "check": "stdio contract failure",
+    "ok": true,
+    "detail": "Invalid arguments: arguments.status: 'closed' is not one of open, pending, resolved"
+  },
+  {
+    "check": "stdio access denied",
+    "ok": true,
+    "detail": "Access denied: delete_ticket needs scope tickets:admin, which support-assistant does not have"
+  },
+  {
+    "check": "http no token",
+    "ok": true,
+    "detail": "HTTP 401: {\"error\": \"invalid_token\"}"
+  },
+  {
+    "check": "http read-only caller",
+    "ok": true,
+    "detail": "search_tickets, get_ticket"
+  },
+  {
+    "check": "http access denied",
+    "ok": true,
+    "detail": "Access denied: add_comment needs scope tickets:write, which reporting-bot does not have"
+  },
+  {
+    "check": "http success call",
+    "ok": true,
+    "detail": "H-1001-c1"
+  }
+]

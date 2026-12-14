@@ -1,0 +1,13 @@
+# MCP Python SDK 2.3.0 client against the course server, 2026-12-14
+PASS  sdk stdio initialize: helpdesk 2025-06-18
+PASS  sdk stdio least privilege: search_tickets, get_ticket, add_comment, update_ticket, get_customer
+PASS  sdk stdio success call: Invoice PDF fails to download
+PASS  sdk stdio contract failure: Invalid arguments: arguments.status: 'closed' is not one of open, pending, resolved
+PASS  sdk stdio access denied: Access denied: delete_ticket needs scope tickets:admin, which support-assistant does not h
+PASS  sdk stdio structured content: 10 tickets, next_cursor '10'
+PASS  sdk stdio resource: # Support SLA policy
+PASS  sdk http initialize: helpdesk 2025-06-18
+PASS  sdk http read-only caller: search_tickets, get_ticket
+PASS  sdk http access denied: Access denied: add_comment needs scope tickets:write, which reporting-bot does not have
+
+10 of 10 SDK checks passed.

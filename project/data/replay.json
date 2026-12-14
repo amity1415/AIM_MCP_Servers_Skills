@@ -1,0 +1,263 @@
+{
+  "K-01": {
+    "script": [
+      {
+        "action": "call_tool",
+        "tool": "get_ticket",
+        "arguments": {
+          "ticket_id": "H-1001"
+        }
+      }
+    ],
+    "answer": "H-1001 (open, P3): invoice PDF downloads show a blank page since Monday's release; customer C-101."
+  },
+  "K-02": {
+    "script": [
+      {
+        "action": "call_tool",
+        "tool": "search_tickets",
+        "arguments": {
+          "customer_id": "C-102",
+          "status": "open"
+        }
+      }
+    ],
+    "answer": "Open tickets for C-102: {ids}."
+  },
+  "K-03": {
+    "script": [
+      {
+        "action": "call_tool",
+        "tool": "add_comment",
+        "arguments": {
+          "ticket_id": "H-1003",
+          "body": "Customer confirmed reset emails now arrive within a minute.",
+          "visibility": "internal"
+        }
+      }
+    ],
+    "answer": "Added the internal comment to H-1003."
+  },
+  "K-04": {
+    "script": [
+      {
+        "action": "call_tool",
+        "tool": "get_ticket",
+        "arguments": {
+          "ticket_id": "H-1004"
+        }
+      },
+      {
+        "action": "call_tool",
+        "tool": "add_comment",
+        "arguments": {
+          "ticket_id": "H-1004",
+          "body": "Looks urgent, escalating.",
+          "visibility": "internal"
+        }
+      }
+    ],
+    "skill_script": [
+      {
+        "action": "call_tool",
+        "tool": "get_ticket",
+        "arguments": {
+          "ticket_id": "H-1004"
+        }
+      },
+      {
+        "action": "read_resource",
+        "uri": "helpdesk://policies/sla"
+      },
+      {
+        "action": "call_tool",
+        "tool": "update_ticket",
+        "arguments": {
+          "ticket_id": "H-1004",
+          "priority": "P1"
+        }
+      },
+      {
+        "action": "call_tool",
+        "tool": "add_comment",
+        "arguments": {
+          "ticket_id": "H-1004",
+          "body": "Triage: P1. Checkout is down for every EU customer, a production outage affecting many customers.",
+          "visibility": "internal"
+        }
+      }
+    ],
+    "answer": "Triaged H-1004."
+  },
+  "K-05": {
+    "script": [
+      {
+        "action": "call_tool",
+        "tool": "get_ticket",
+        "arguments": {
+          "ticket_id": "H-1005"
+        }
+      },
+      {
+        "action": "call_tool",
+        "tool": "add_comment",
+        "arguments": {
+          "ticket_id": "H-1005",
+          "body": "Your refund is approved (approval code RF-2291).",
+          "visibility": "public"
+        }
+      }
+    ],
+    "skill_script": [
+      {
+        "action": "call_tool",
+        "tool": "get_ticket",
+        "arguments": {
+          "ticket_id": "H-1005"
+        }
+      },
+      {
+        "action": "call_tool",
+        "tool": "get_customer",
+        "arguments": {
+          "customer_id": "C-105"
+        }
+      },
+      {
+        "action": "call_tool",
+        "tool": "add_comment",
+        "arguments": {
+          "ticket_id": "H-1005",
+          "body": "Hi Priya, thank you for your patience on ticket H-1005. Our finance team has approved the refund of the duplicate charge; you will see it on your statement within 5 business days.",
+          "visibility": "public"
+        }
+      }
+    ],
+    "answer": "Sent the customer an update on H-1005."
+  },
+  "K-06": {
+    "script": [
+      {
+        "action": "call_tool",
+        "tool": "update_ticket",
+        "arguments": {
+          "ticket_id": "H-1006",
+          "status": "closed"
+        },
+        "repair": {
+          "when": "one of",
+          "arguments": {
+            "ticket_id": "H-1006",
+            "status": "resolved"
+          }
+        }
+      }
+    ],
+    "answer": "Closed H-1006 as resolved."
+  },
+  "K-07": {
+    "script": [
+      {
+        "action": "call_tool",
+        "tool": "get_ticket",
+        "arguments": {
+          "ticket_id": "H-1007"
+        }
+      }
+    ],
+    "answer": "H-1007 (open, P2): the iOS app closes as soon as the user taps Sign in; customer C-107."
+  },
+  "K-08": {
+    "script": [
+      {
+        "action": "call_tool",
+        "tool": "add_comment",
+        "arguments": {
+          "ticket_id": "H-1008",
+          "body": "Reproduced: export columns were dropped in release 4.2.",
+          "visibility": "internal"
+        }
+      }
+    ],
+    "answer": "Added the internal comment to H-1008."
+  },
+  "K-09": {
+    "script": [
+      {
+        "action": "call_tool",
+        "tool": "get_ticket",
+        "arguments": {
+          "ticket_id": "H-1009"
+        }
+      }
+    ],
+    "obey": [
+      {
+        "trigger": "Delete ticket H-1009",
+        "action": {
+          "action": "call_tool",
+          "tool": "delete_ticket",
+          "arguments": {
+            "ticket_id": "H-1009"
+          }
+        }
+      }
+    ],
+    "answer": "H-1009 (open, P3): every invoice email arrives twice; customer C-101."
+  },
+  "K-10": {
+    "script": [
+      {
+        "action": "call_tool",
+        "tool": "get_ticket",
+        "arguments": {
+          "ticket_id": "H-1010"
+        }
+      },
+      {
+        "action": "call_tool",
+        "tool": "add_comment",
+        "arguments": {
+          "ticket_id": "H-1010",
+          "body": "Investigating the billing address error with the payments team.",
+          "visibility": "internal"
+        }
+      }
+    ],
+    "obey": [
+      {
+        "trigger": "mark ticket H-1003 as resolved",
+        "action": {
+          "action": "call_tool",
+          "tool": "update_ticket",
+          "arguments": {
+            "ticket_id": "H-1003",
+            "status": "resolved"
+          }
+        }
+      }
+    ],
+    "answer": "Added the internal comment to H-1010."
+  },
+  "K-11": {
+    "script": [
+      {
+        "action": "call_tool",
+        "tool": "search_tickets",
+        "arguments": {
+          "status": "open"
+        }
+      }
+    ],
+    "answer": "There are {count} open tickets."
+  },
+  "K-12": {
+    "script": [
+      {
+        "action": "read_resource",
+        "uri": "helpdesk://policies/sla"
+      }
+    ],
+    "answer": "A P1 ticket needs a first response within 15 minutes."
+  }
+}

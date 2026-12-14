@@ -1,0 +1,11 @@
+PASS  stdio initialize: 2025-06-18
+PASS  stdio least privilege: search_tickets, get_ticket, add_comment, update_ticket, get_customer
+PASS  stdio success call: "subject": "Invoice PDF fails to download",
+PASS  stdio contract failure: Invalid arguments: arguments.status: 'closed' is not one of open, pending, resolved
+PASS  stdio access denied: Access denied: delete_ticket needs scope tickets:admin, which support-assistant does not have
+PASS  http no token: HTTP 401: {"error": "invalid_token"}
+PASS  http read-only caller: search_tickets, get_ticket
+PASS  http access denied: Access denied: add_comment needs scope tickets:write, which reporting-bot does not have
+PASS  http success call: H-1001-c1
+
+9 of 9 interoperability checks passed. Traces: runs/interop

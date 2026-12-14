@@ -1,0 +1,2 @@
+{"ts": 1797279138.243, "principal": "reporting-bot", "server_identity": "support-assistant", "tool": "add_comment", "decision": "deny", "reason": "add_comment needs scope tickets:write, which reporting-bot does not have", "arguments_sha256": "7498d0328a624511"}
+{"ts": 1797279138.245, "principal": "support-assistant", "server_identity": "support-assistant", "tool": "add_comment", "decision": "allow", "ok": true, "ms": 0, "arguments_sha256": "e71c8de1835fb774"}
